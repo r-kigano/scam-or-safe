@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="A game controller, a headset and a gift box on a fishing hook">
+  <rect width="640" height="300" fill="#2d2b2b"/>
+  <circle cx="300" cy="170" r="150" fill="#3d3a3a"/>
+  <g fill="#57524f"><rect x="40" y="40" width="14" height="14"/><rect x="54" y="54" width="14" height="14"/><rect x="220" y="26" width="14" height="14"/><rect x="452" y="60" width="14" height="14"/><rect x="466" y="46" width="14" height="14"/><rect x="26" y="262" width="14" height="14"/><rect x="600" y="256" width="14" height="14"/><rect x="586" y="270" width="14" height="14"/></g>
+  <!-- headset -->
+  <path d="M62 178v-24a58 58 0 0 1 116 0v24" stroke="#2f8fd6" stroke-width="14" fill="none"/>
+  <rect x="44" y="164" width="34" height="62" rx="12" fill="#f3f2f2"/><rect x="162" y="164" width="34" height="62" rx="12" fill="#f3f2f2"/>
+  <path d="M62 226q4 26 42 26" stroke="#f3f2f2" stroke-width="7" fill="none" stroke-linecap="round"/><rect x="100" y="243" width="26" height="17" rx="8" fill="#ec3013"/>
+  <!-- controller -->
+  <path d="M274 104h132c44 0 62 44 70 100 5 36-6 58-28 58-24 0-34-42-62-42h-92c-28 0-38 42-62 42-22 0-33-22-28-58 8-56 26-100 70-100z" fill="#ec3013"/>
+  <path d="M276 132h20v18h18v20h-18v18h-20v-18h-18v-20h18z" fill="#2d2b2b"/>
+  <circle cx="398" cy="138" r="11" fill="#f2b632"/><circle cx="398" cy="182" r="11" fill="#1a9d4a"/><circle cx="376" cy="160" r="11" fill="#f3f2f2"/><circle cx="420" cy="160" r="11" fill="#2f8fd6"/>
+  <rect x="326" y="132" width="28" height="9" rx="4" fill="#ae1800"/>
+  <circle cx="316" cy="196" r="17" fill="#2d2b2b"/><circle cx="364" cy="196" r="17" fill="#2d2b2b"/>
+  <!-- gift on a hook -->
+  <path d="M552 0v56" stroke="#f3f2f2" stroke-width="4"/>
+  <circle cx="552" cy="62" r="7" fill="none" stroke="#f3f2f2" stroke-width="5"/>
+  <path d="M552 69v50" stroke="#f3f2f2" stroke-width="6"/>
+  <path d="M552 140c-40-2-46-34-24-36 14-1 22 18 24 36zM552 140c40-2 46-34 24-36-14-1-22 18-24 36z" fill="none" stroke="#ec3013" stroke-width="9"/>
+  <rect x="496" y="140" width="112" height="28" fill="#f2b632"/><rect x="504" y="168" width="96" height="66" fill="#d99a14"/>
+  <rect x="541" y="140" width="22" height="94" fill="#ec3013"/>
+  <path d="M552 119v66a19 19 0 0 1-38 0v-8" stroke="#f3f2f2" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M514 168l-11 16h16z" fill="#f3f2f2"/>
+</svg>

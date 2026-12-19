@@ -108,7 +108,7 @@ h1 { font-family: var(--font-heading); font-weight: 800; margin: 0; }
 /* ── Intro screen ──────────────────────────────────────────── */
 
 .intro {
-  padding: 0 24px 28px;
+  padding: 20px 24px 28px;
 }
 .intro-body {
   flex: 1; display: flex; flex-direction: column; gap: 16px; justify-content: center;
@@ -124,10 +124,30 @@ h1 { font-family: var(--font-heading); font-weight: 800; margin: 0; }
 .rule svg { flex: none; margin-top: 2px; }
 .rule-text { font-size: 13px; }
 
-.difficulty-section { margin-top: 22px; }
+.section-label { font-size: 13px; font-weight: 600; }
+.section-cards { display: flex; flex-direction: column; gap: 12px; margin-top: -6px; }
+.section-card {
+  display: block; width: 100%; padding: 0; text-align: left; cursor: pointer;
+  font-family: var(--font-body); color: var(--color-text);
+  background: var(--color-surface); border: 1px solid var(--color-divider);
+}
+.section-card:active { background: var(--color-neutral-300); }
+.section-img { display: block; width: 100%; height: auto; aspect-ratio: 640 / 300; }
+.section-card .section-img { aspect-ratio: 640 / 230; object-fit: cover; }
+.section-card-text { display: flex; flex-direction: column; gap: 2px; padding: 10px 14px 12px; }
+.section-name { font-family: var(--font-heading); font-weight: 800; font-size: 18px; letter-spacing: 0.04em; text-transform: uppercase; }
+.section-blurb { font-size: 13px; line-height: 1.4; }
+.section-count { font-size: 12px; font-weight: 600; color: var(--color-accent-700); }
+
+.section-screen { gap: 14px; padding-top: 16px; }
+.section-screen > * { flex: none; }
+.section-screen h1.section-name { font-size: 28px; line-height: 1.2; }
+.section-back { align-self: flex-start; min-height: 44px; }
+
+.difficulty-section { margin-top: 2px; }
 .difficulty-label { font-size: 13px; font-weight: 600; margin-bottom: 10px; }
-.difficulty-options { display: flex; flex-direction: column; gap: 10px; }
-.difficulty-btn { flex-direction: column; align-items: flex-start; gap: 2px; min-height: 56px; margin-top: 0; }
+.difficulty-options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.difficulty-btn { min-height: 56px; margin-top: 0; justify-content: center; text-align: center; }
 .difficulty-name { font-family: var(--font-heading); font-weight: 800; font-size: 15px; }
 
 /* ── Playing screen ────────────────────────────────────────── */
@@ -142,7 +162,7 @@ h1 { font-family: var(--font-heading); font-weight: 800; margin: 0; }
 .play-header .q-count { font-family: var(--font-heading); font-weight: 800; font-size: 13px; letter-spacing: 0.05em; }
 .play-header .timer { font-family: var(--font-heading); font-weight: 800; font-size: 20px; }
 .progress {
-  display: grid; gap: 2px; height: 7px; margin-bottom: 18px;
+  display: grid; gap: 1px; height: 7px; margin-bottom: 18px;
 }
 .progress-cell { height: 100%; background: var(--color-neutral-300); }
 .progress-cell.correct { background: var(--color-success); }
@@ -200,6 +220,8 @@ h1 { font-family: var(--font-heading); font-weight: 800; margin: 0; }
 .result {
   padding: 0 24px 28px; justify-content: center; gap: 16px; text-align: center;
 }
+.result-img { width: min(240px, 60vw); align-self: center; flex: none; }
+.result-section { font-family: var(--font-heading); font-weight: 800; font-size: 16px; letter-spacing: 0.04em; text-transform: uppercase; }
 .result-kicker { font-family: var(--font-heading); font-weight: 800; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-accent); }
 .result-score { font-family: var(--font-heading); font-weight: 800; font-size: 64px; line-height: 1; }
 .result-score .of { font-size: 28px; opacity: .5; }

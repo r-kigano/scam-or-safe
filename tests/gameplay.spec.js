@@ -1,16 +1,45 @@
 const { test, expect } = require('@playwright/test');
-const { QUESTIONS, openApp, startGame, answer, playThrough, currentQuestionIndex } = require('./helpers');
+const { SECTIONS, QUESTIONS, openApp, openSection, startGame, answer, playThrough, currentQuestionIndex } = require('./helpers');
 
 test.beforeEach(async ({ page }) => {
   await openApp(page);
 });
 
-test('intro shows title, question count and four time limits', async ({ page }) => {
+test('intro shows the title, the total and the three sections with their pictures', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Scam or Safe?' })).toBeVisible();
-  await expect(page.locator('.lede')).toContainText(`${QUESTIONS.length} real-life moments`);
-  for (const m of [5, 9, 13, 17]) {
-    await expect(page.getByRole('button', { name: `${m} minutes` })).toBeVisible();
+  await expect(page.locator('.lede')).toContainText('300 real-life moments');
+  await expect(page.locator('.section-card')).toHaveCount(3);
+  for (const s of SECTIONS) {
+    const card = page.getByRole('button', { name: s.name });
+    await card.scrollIntoViewIfNeeded();
+    await expect(card).toContainText('100 questions');
+    await expect.poll(() => card.locator('img').evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
   }
+});
+
+for (const s of SECTIONS) {
+  test(`${s.name}: opens its own page, plays its own questions and reaches full marks`, async ({ page }) => {
+    await openSection(page, s.id);
+    await expect(page.getByRole('heading', { name: s.name })).toBeVisible();
+    await expect.poll(() => page.locator('.section-hero').evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
+    for (const m of [5, 9, 13, 17]) {
+      await expect(page.getByRole('button', { name: `${m} minutes` })).toBeVisible();
+    }
+    await page.getByRole('button', { name: '17 minutes' }).click();
+    await expect(page.locator('.card-kicker')).toHaveText(s.name);
+    await expect(page.locator('.q-count')).toHaveText('Q1 / 100');
+    await expect(page.locator('.scenario-text')).toHaveText(s.questions[0].text);
+    await playThrough(page, 100, { questions: s.questions });
+    await expect(page.locator('.result-section')).toHaveText(s.name);
+    await expect(page.locator('.result-score')).toHaveText('100/100');
+  });
+}
+
+test('All sections goes back so another section can be picked', async ({ page }) => {
+  await openSection(page, 'students');
+  await page.getByRole('button', { name: 'All sections' }).click();
+  await startGame(page, 5, 'gamers');
+  await expect(page.locator('.card-kicker')).toHaveText('Gamers');
 });
 
 for (const [minutes, label] of [[5, '5:00'], [9, '9:00'], [13, '13:00'], [17, '17:00']]) {
@@ -163,6 +192,13 @@ test.describe('Android Back button (MainActivity calls window.scamOrSafeBack)', 
   const pressBack = (page) => page.evaluate(() => window.scamOrSafeBack());
 
   test('on the start screen, Back lets Android close the app', async ({ page }) => {
+    expect(await pressBack(page)).toBe(false);
+  });
+
+  test('on a section page, Back returns to the start screen', async ({ page }) => {
+    await openSection(page);
+    expect(await pressBack(page)).toBe(true);
+    await expect(page.locator('.section-card')).toHaveCount(3);
     expect(await pressBack(page)).toBe(false);
   });
 

@@ -13,11 +13,15 @@ name: Scam or Safe - installed app smoke test
 - extendedWaitUntil:
     visible: "Scam or Safe."
     timeout: 30000
-- assertVisible: "5 minutes"
+- assertVisible: ".*Students.*"
 - takeScreenshot: scamorsafe-1-intro
 
+- tapOn: ".*Students.*"
+- assertVisible: "5 minutes"
+- takeScreenshot: scamorsafe-1b-section
+
 - tapOn: "5 minutes"
-- assertVisible: "Q1 / 200"
+- assertVisible: "Q1 / 100"
 - assertVisible: "It's a scam"
 - takeScreenshot: scamorsafe-2-question
 
@@ -25,18 +29,18 @@ name: Scam or Safe - installed app smoke test
 - assertVisible: "CORRECT|NOT QUITE"
 - takeScreenshot: scamorsafe-3-feedback
 - tapOn: "Continue"
-- assertVisible: "Q2 / 200"
+- assertVisible: "Q2 / 100"
 
 - tapOn: "Safe"
 - assertVisible: "CORRECT|NOT QUITE"
 - tapOn: "Continue"
-- assertVisible: "Q3 / 200"
+- assertVisible: "Q3 / 100"
 
 # Android Back button mid-game asks before quitting (MainActivity routes Back into app.js).
 - back
 - assertVisible: "Leave this game.*"
 - tapOn: "Cancel"
-- assertVisible: "Q3 / 200"
+- assertVisible: "Q3 / 100"
 - back
 - tapOn: "OK"
 - extendedWaitUntil:

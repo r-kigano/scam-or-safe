@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="An office desk with a monitor, a briefcase and a coffee cup, and an email on a fishing hook">
+  <rect width="640" height="300" fill="#cfe4f5"/>
+  <circle cx="300" cy="170" r="150" fill="#b4d5ef"/>
+  <rect y="248" width="640" height="52" fill="#2d2b2b"/>
+  <!-- briefcase -->
+  <path d="M96 164v-16a10 10 0 0 1 10-10h48a10 10 0 0 1 10 10v16" stroke="#57524f" stroke-width="10" fill="none"/>
+  <rect x="48" y="160" width="164" height="88" rx="8" fill="#7c4a2d"/>
+  <path d="M48 196h164v8H48z" fill="#5f3721"/>
+  <rect x="118" y="188" width="24" height="24" rx="3" fill="#f2b632"/>
+  <!-- monitor -->
+  <rect x="242" y="64" width="212" height="142" rx="8" fill="#2d2b2b"/>
+  <rect x="254" y="76" width="188" height="118" fill="#f8f4f4"/>
+  <rect x="254" y="76" width="188" height="18" fill="#2f8fd6"/>
+  <rect x="270" y="150" width="20" height="32" fill="#2f8fd6"/><rect x="300" y="134" width="20" height="48" fill="#2f8fd6"/><rect x="330" y="142" width="20" height="40" fill="#2f8fd6"/><rect x="360" y="116" width="20" height="66" fill="#ec3013"/>
+  <rect x="394" y="116" width="34" height="8" fill="#d7d3d3"/><rect x="394" y="132" width="34" height="8" fill="#d7d3d3"/><rect x="394" y="148" width="24" height="8" fill="#d7d3d3"/>
+  <path d="M332 206h32v30h-32z" fill="#57524f"/><rect x="296" y="236" width="104" height="12" rx="4" fill="#57524f"/>
+  <!-- coffee -->
+  <path d="M462 210h44v26a12 12 0 0 1-12 12h-20a12 12 0 0 1-12-12z" fill="#ec3013"/>
+  <path d="M506 217h5a8 8 0 0 1 0 16h-5" stroke="#ec3013" stroke-width="6" fill="none"/>
+  <!-- email on a hook -->
+  <path d="M562 0v66" stroke="#201e1d" stroke-width="4"/>
+  <circle cx="562" cy="72" r="7" fill="none" stroke="#201e1d" stroke-width="5"/>
+  <rect x="496" y="120" width="132" height="88" rx="4" fill="#fff"/>
+  <path d="M496 124l66 50 66-50" stroke="#d7d3d3" stroke-width="6" fill="none"/>
+  <path d="M562 79v56a19 19 0 0 1-38 0v-8" stroke="#201e1d" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M524 118l-11 16h16z" fill="#201e1d"/>
+  <circle cx="624" cy="122" r="14" fill="#ec3013"/><path d="M624 113v10M624 130v1" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+</svg>

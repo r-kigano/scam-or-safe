@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="A laptop wearing a graduation cap, a stack of books, and a suspicious message on a fishing hook">
+  <rect width="640" height="300" fill="#ffd9cf"/>
+  <circle cx="300" cy="170" r="150" fill="#ffc4b8"/>
+  <rect y="248" width="640" height="52" fill="#2d2b2b"/>
+  <!-- books -->
+  <rect x="52" y="220" width="150" height="28" fill="#ec3013"/><rect x="180" y="225" width="22" height="18" fill="#f8f4f4"/>
+  <rect x="64" y="192" width="132" height="28" fill="#2f8fd6"/><rect x="64" y="197" width="22" height="18" fill="#f8f4f4"/>
+  <rect x="56" y="166" width="126" height="26" fill="#1a9d4a"/><rect x="162" y="171" width="20" height="16" fill="#f8f4f4"/>
+  <!-- apple -->
+  <circle cx="112" cy="146" r="20" fill="#ec3013"/><circle cx="126" cy="146" r="20" fill="#ec3013"/>
+  <path d="M119 130q0-12 8-18" stroke="#2d2b2b" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M124 122q12-14 24-6q-10 12-24 6z" fill="#1a9d4a"/>
+  <!-- laptop -->
+  <rect x="236" y="108" width="204" height="132" rx="8" fill="#2d2b2b"/>
+  <rect x="248" y="120" width="180" height="108" fill="#f8f4f4"/>
+  <rect x="266" y="152" width="92" height="10" fill="#ec3013"/>
+  <rect x="266" y="172" width="144" height="8" fill="#d7d3d3"/><rect x="266" y="188" width="144" height="8" fill="#d7d3d3"/><rect x="266" y="204" width="84" height="8" fill="#d7d3d3"/>
+  <path d="M214 240h248l-12 16H226z" fill="#57524f"/>
+  <!-- graduation cap -->
+  <path d="M290 84v26q48 24 96 0V84z" fill="#201e1d"/>
+  <path d="M338 38l98 38-98 38-98-38z" fill="#3b3837"/>
+  <path d="M338 76l74 12v34" stroke="#ec3013" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M404 120h16l5 24h-26z" fill="#ec3013"/>
+  <!-- message on a hook -->
+  <path d="M538 0v66" stroke="#201e1d" stroke-width="4"/>
+  <circle cx="538" cy="72" r="7" fill="none" stroke="#201e1d" stroke-width="5"/>
+  <path d="M484 112h108a10 10 0 0 1 10 10v66a10 10 0 0 1-10 10h-62l-24 24v-24h-22a10 10 0 0 1-10-10v-66a10 10 0 0 1 10-10z" fill="#fff"/>
+  <path d="M538 79v50a19 19 0 0 1-38 0v-8" stroke="#201e1d" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M500 112l-11 16h16z" fill="#201e1d"/>
+  <rect x="496" y="168" width="84" height="9" fill="#d7d3d3"/>
+  <circle cx="574" cy="138" r="15" fill="#ec3013"/><path d="M574 130v9M574 145v1" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+</svg>
