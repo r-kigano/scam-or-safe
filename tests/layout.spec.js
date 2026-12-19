@@ -25,6 +25,15 @@ test('intro fits the screen width', async ({ page }) => {
   await page.screenshot({ path: test.info().outputPath('intro.png'), fullPage: true });
 });
 
+test('on an iPad, all three sections are visible without scrolling', async ({ page }) => {
+  await page.setViewportSize({ width: 1024, height: 1366 });
+  await expectNoHorizontalScroll(page);
+  for (const s of SECTIONS) await expectInViewport(page, `[data-section="${s.id}"]`);
+  await openSection(page);
+  await expectNoHorizontalScroll(page);
+  await expectInViewport(page, '.difficulty-btn >> nth=3');
+});
+
 for (const { id, name, questions } of SECTIONS) {
   const longest = (key) => questions.reduce((a, q, i) => (q[key].length > questions[a][key].length ? i : a), 0);
 
